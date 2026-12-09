@@ -1,0 +1,6 @@
+{
+  "min": {"pass_rate": 0.70, "faithfulness": 0.80, "context_recall": 0.80, "citation_accuracy": 0.85},
+  "max_drop": 0.05,
+  "budget": {"tokens_per_request": 1500, "cost_per_1k_usd": 3.00, "p95_latency_ms": 8000},
+  "max_cost_increase_pct": 15
+}
