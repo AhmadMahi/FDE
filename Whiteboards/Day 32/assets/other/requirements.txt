@@ -1,0 +1,12 @@
+openai
+openai-agents
+langchain-openai
+ragas==0.4.4
+deepeval==4.3.7
+langsmith[openai-agents]==0.16.9
+pytest
+pandas
+python-dotenv
+ipykernel
+ipywidgets
+matplotlib
